@@ -184,4 +184,4 @@ Arquitetura técnica alinhada com as recomendações do OWASP Top 10 CI/CD Secur
 
 ***
 
-© 2027 TAVARDT Portugal. Todos os direitos reservados. Soberania e Defesa de Infraestrutura.
+© 2027 TAVARDT. Todos os direitos reservados.
